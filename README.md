@@ -3,18 +3,9 @@
 * son mejores las albondigas
 
 
+szs 1 mente cordianda es mejor q 2
+o ustd q dice
 
-oe cuho es mejor trabajar asi. menos distacciones
 
-
-no es asi, es mejor trabajar asi. menos distacciones
-
-no es asi, es mejor trabajar asi. menos distacciones
-
-no es asi, es mejor trabajar asi. menos distacciones
-
-no es asi, es mejor trabajar asi. menos distacciones
-
-no es asi, es mejor trabajar asi. menos distacciones
-
-no es asi, es mejor trabajar asi. menos distacciones
+a ver q pasa aca
+y aca.
