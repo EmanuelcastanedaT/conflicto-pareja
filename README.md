@@ -1,8 +1,11 @@
-<<<<<<< HEAD
 # conflicto-pareja mellos
-=======
-
 
 * son mejores las albondigas
->>>>>>> 1c98c0f90e6064ca8fbf6b418354de334d484ee7
 
+
+szs 1 mente cordianda es mejor q 2
+o ustd q dice
+
+
+a ver q pasa aca
+y aca.
