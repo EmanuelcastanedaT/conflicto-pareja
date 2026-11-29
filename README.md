@@ -9,3 +9,7 @@ o ustd q dice
 
 a ver q pasa aca
 y aca.
+
+
+# pelicula : pitbull 
+* hiperrealista del crimen y la policía, y personajes atrapados entre la violencia callejera y sus propios conflictos internos.
